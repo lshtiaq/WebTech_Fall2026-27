@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-us">
+
+  <head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Patient Registration Form </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+  </head>
+
+  <body>
+    <form onsubmit="return collect_data()" novalidate>
+        <h1> Patient Registration Form </h1>
+        <br>
+        <fieldset>
+            <legend> Patient Information </legend>
+            <table>
+                <tr>
+                  <td> <label for="PatientName"> Patient Name </label></td>
+                  <td> <input type="text" for="PatientName" id="PatientName" placeholder="Enter your name..."> <p id="nameError"> </p></td>
+                  
+                </tr>
+                <tr>
+                  <td> <label for="PatientAge"> Enter your age </label> </td>
+                  <td> <input type="number" for="PatientAge" id="PatientAge" placeholder="Enter your age..."> <p id="ageError"> </p> </td>
+                </tr>
+                <tr>
+                  <td> <label for="PatientEmail"> Email </label> </td>
+                  <td> <input type="email" for="PatientEmail" id="PatientEmail" placeholder="Enter your email..."></td>
+                </tr>
+                <tr>
+                  <td> <label for="PatientGender"> Gender </label> </td>
+                  <td> 
+                    <input type="radio" for="PatientGender" name ="Gender" id="Male" value="Male"> Male
+                    <input type="radio" for="PatientGender" name ="Gender" id="Female" value="Female" > Female
+                    <input type="radio" for="PatientGender" name ="Gender" id="Other" value="Other" > Other
+                    <p id="genderError"> </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td> <label for="MedicalDocument"> Medical Document </label></td>
+                  <td> <input type="file" for="MedicalDocument" id="MedicalDocument" >
+                </tr>
+                <tr>
+                  <td> <label for="DOB"> DOB </label></td>
+                  <td> <input type="date" for="DOB" id="DOB" > </td>
+                </tr>
+                <tr>
+                  <td> <label for="Address"> Address </label></td>
+                  <td> <input type="textarea" for="Address" id="Address" placeholder="Enter your address...">
+                </tr>
+                <tr>
+                  <td> <label for="Citizenship"> Citizenship </label></td>
+                  <td> 
+                    <select>
+                      <option id="Default"> Choose your country </option>
+                      <option id="BD"> Bangladesh </option>
+                      <option id="USA"> United States of America </option>
+                      <option id="Uk"> United Kingdom </option>
+                    </select>
+                  </td>
+                </tr>
+                <tr>
+                  <td> <label for="Department"> Choose Department </label></td>
+                  <td> 
+                    <input type="checkbox" for="Department" name="Dept" id="Cardiac" value="Cardiac"> Cardiac 
+                    <input type="checkbox" for="Department" name="Dept" id="Gyno" value="Gyno"> Gyno 
+                    <input type="checkbox" for="Department" name="Dept" id="Orthopedic" value="Orthopedic"> Orthopedic 
+                    <p id="deptError"> </p>
+                  </td>
+                </tr>
+            </table>
+
+        </fieldset>
+        <br>
+        <input type="submit" for="submit" value="Submit">
+        <input type="reset" for="reset" value="Reset">
+
+    </form>
+
+  </body>
+</html>

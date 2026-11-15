@@ -1,0 +1,25 @@
+*{
+	box-sizing: border-box;  /*  */
+}
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; /* লেখার font নির্ধারণ করে */
+	font-size: 16px;  /*  লেখার default size 16 pixel করে  */
+	padding: 30px 20px;  /* উপরে-নিচে 30px এবং ডানে-বামে 20px ভেতরের space দেয় */
+	background-color: rgb(190, 222, 255);   /* পুরো webpage-এর background color নির্ধারণ করে */
+	max-width: 720px;  /* Body-এর সর্বোচ্চ width 720px করে */
+	margin: 0 auto;
+}
+
+fieldset{
+    background-color: whitesmoke;
+    border: 2px solid;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend{
+	background-color: rgb(245, 245, 220);
+	border-radius: 5px;
+	border: 2px solid;
+}
