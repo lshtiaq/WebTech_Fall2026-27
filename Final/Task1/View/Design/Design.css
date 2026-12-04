@@ -1,0 +1,92 @@
+
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 40px;
+    background-color: white;
+    color: black;
+}
+
+h1{
+    color: black;
+    margin-bottom: 50px;
+}
+
+form{
+    max-width: 570px;
+    text-align: center;
+}
+
+.form-row{
+    display: grid;
+    grid-template-columns: 90px 263px 15px;
+    column-gap: 10px;
+    margin-bottom: 14px;
+    align-items: center;
+}
+
+.form-row > label{
+    font-size: 18px;
+}
+
+.form-row > input[type="text"]{
+    width: 263px;
+    height: 35px;
+    padding: 5px;
+    border: 2px solid gray;
+    box-sizing: border-box;
+}
+
+textarea{
+    width: 263px;
+    height: 67px;
+    padding: 5px;
+    border: 2px solid gray;
+    box-sizing: border-box;
+    resize: none;
+}
+
+.required{
+    color: darkred;
+    font-size: 18px;
+}
+
+.error{
+    grid-column: 2 / 4;
+    color: red;
+    font-size: 13px;
+    min-height: 15px;
+}
+
+.gender-options{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.gender-options label{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 16px;
+}
+
+.gender-options input{
+    margin: 0;
+}
+
+#submit{
+    padding: 8px 24px;
+    background-color: #eeeeee;
+    color: black;
+    border: 2px solid gray;
+    border-radius: 6px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.success{
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+}
