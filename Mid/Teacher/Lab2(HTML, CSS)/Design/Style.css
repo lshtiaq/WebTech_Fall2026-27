@@ -1,0 +1,65 @@
+* {
+    box-sizing: border-box; /* সব HTML element-এর width ও height-এর মধ্যে padding এবং border অন্তর্ভুক্ত করে */
+}
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; /* লেখার font নির্ধারণ করে */
+    font-size: 16px; /* লেখার default size 16 pixel করে */
+    background-color: whitesmoke; /* পুরো webpage-এর background color নির্ধারণ করে */
+    max-width: 720px; /* Body-এর সর্বোচ্চ width 720px করে */
+    margin: 0 auto; /* উপরে-নিচে margin 0 রাখে এবং ডানে-বামে auto margin দিয়ে body-কে center করে */
+    padding: 30px 20px; /* উপরে-নিচে 30px এবং ডানে-বামে 20px ভেতরের space দেয় */
+}
+
+#logo {
+    display: block; /* Image-কে block element-এ পরিবর্তন করে */
+    width: 150px; /* Logo-এর width 150px নির্ধারণ করে */
+    height: 150px; /* Logo-এর height 150px নির্ধারণ করে */
+    margin: 0 auto; /* Logo-কে horizontal direction-এ center করে */
+    border-radius: 50%; /* Logo-এর corner গোলাকার করে বৃত্তের আকার দেয় */
+    object-fit: cover; /* Image-এর অনুপাত ঠিক রেখে পুরো box পূরণ করে, প্রয়োজনে অতিরিক্ত অংশ crop করে */
+}
+
+h1 {
+    text-align: center; /* Heading-এর লেখাকে মাঝখানে রাখে */
+    color: blue; /* Heading-এর লেখার color blue করে */
+    border-bottom: 3px solid brown; /* Heading-এর নিচে 3px পুরু brown solid border তৈরি করে */
+    padding-bottom: 12px; /* Heading-এর লেখা এবং নিচের border-এর মধ্যে 12px ভেতরের space দেয় */
+    margin-bottom: 10px; /* Heading-এর নিচে 10px বাইরের space দেয় */
+}
+
+video {
+    display: block; /* Video-কে block element-এ পরিবর্তন করে */
+    width: 100%; /* Video parent element-এর সম্পূর্ণ width নেয় */
+    max-width: 560px; /* Video-এর সর্বোচ্চ width 560px রাখে */
+    height: auto; /* Video-এর aspect ratio অনুযায়ী height স্বয়ংক্রিয়ভাবে নির্ধারণ করে */
+    margin: 0 auto 25px auto; /* Top 0, Right auto, Bottom 25px এবং Left auto margin দেয়; ফলে video center হয় */
+    background-color: whitesmoke; /* Video-এর background color whitesmoke করে */
+}
+
+fieldset {
+    background-color: bisque; /* Fieldset-এর background color bisque করে */
+    border: 1px solid; /* Fieldset-এর চারপাশে 1px পুরু solid border তৈরি করে */
+    border-radius: 8px; /* Fieldset-এর corner 8px গোলাকার করে */
+    padding: 20px; /* Fieldset-এর ভেতরে চারদিকে 20px space দেয় */
+    margin-bottom: 20px; /* প্রতিটি fieldset-এর নিচে 20px বাইরের space দেয় */
+}
+
+legend {
+    font-weight: bold; /* Legend-এর লেখাকে bold করে */
+    color: white; /* Legend-এর লেখার color white করে */
+    background-color: black; /* Legend-এর background color black করে */
+    padding: 6px 14px; /* উপরে-নিচে 6px এবং ডানে-বামে 14px ভেতরের space দেয় */
+    border-radius: 100px; /* Legend-এর corner অনেকটা গোলাকার করে pill shape তৈরি করে */
+}
+
+table {
+    width: 100%; /* Table parent element-এর সম্পূর্ণ width নেয় */
+    border-collapse: collapse; /* Table cell-গুলোর border একত্রিত করে, যাতে double border না দেখা যায় */
+}
+
+td {
+    padding: 8px 6px; /* Table cell-এর উপরে-নিচে 8px এবং ডানে-বামে 6px ভেতরের space দেয় */
+    vertical-align: top; /* Table cell-এর content-কে উপরের দিকে align করে */
+}
+
