@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . "../../Controller/RegistrationController.php";
+require_once __DIR__ . "/../../Controller/RegistrationController.php";
 ?>
 <!DOCTYPE html>
 <html lang="en-US">

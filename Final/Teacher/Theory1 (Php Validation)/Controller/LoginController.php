@@ -26,7 +26,7 @@ function validatePassword(string $Password): string
     // Requires: 8+ chars, 1 uppercase, 1 lowercase, 1 number, 1 special char (Bangladesh@123)
     if(!preg_match("/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$/",$Password))
         {
-            return "Invalid Password";
+            return "Please follow the rules";
         }
     return "";
 }
